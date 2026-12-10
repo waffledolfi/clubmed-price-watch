@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T08:21:42",
+  "generated": "2026-12-10T11:22:54",
   "product_id": "KIPC_WINTER",
   "range": [
     "2026-12-01",
@@ -16,37 +16,10 @@
   "target": 4800,
   "results": [
     {
-      "start_date": "2026-12-08",
-      "nights": 4,
-      "best_price": 8236,
-      "initial_price": 8236,
-      "currency": "SGD",
-      "discount_pct": 0.0,
-      "weekday": "Tue"
-    },
-    {
-      "start_date": "2026-12-08",
-      "nights": 5,
-      "best_price": 10230,
-      "initial_price": 10764,
-      "currency": "SGD",
-      "discount_pct": 5.0,
-      "weekday": "Tue"
-    },
-    {
-      "start_date": "2026-12-08",
-      "nights": 6,
-      "best_price": 12630,
-      "initial_price": 13290,
-      "currency": "SGD",
-      "discount_pct": 5.0,
-      "weekday": "Tue"
-    },
-    {
       "start_date": "2026-12-15",
       "nights": 4,
-      "best_price": 11096,
-      "initial_price": 11096,
+      "best_price": 8976,
+      "initial_price": 8976,
       "currency": "SGD",
       "discount_pct": 0.0,
       "weekday": "Tue"
@@ -99,8 +72,8 @@
     {
       "start_date": "2027-01-12",
       "nights": 4,
-      "best_price": 15932,
-      "initial_price": 15932,
+      "best_price": 12200,
+      "initial_price": 12200,
       "currency": "SGD",
       "discount_pct": 0.0,
       "weekday": "Tue"
@@ -108,8 +81,8 @@
     {
       "start_date": "2027-01-12",
       "nights": 5,
-      "best_price": 18874,
-      "initial_price": 19862,
+      "best_price": 14454,
+      "initial_price": 15210,
       "currency": "SGD",
       "discount_pct": 5.0,
       "weekday": "Tue"
@@ -117,8 +90,8 @@
     {
       "start_date": "2027-01-12",
       "nights": 6,
-      "best_price": 26576,
-      "initial_price": 27968,
+      "best_price": 17310,
+      "initial_price": 18216,
       "currency": "SGD",
       "discount_pct": 5.0,
       "weekday": "Tue"
@@ -238,33 +211,6 @@
       "initial_price": 8534,
       "currency": "SGD",
       "discount_pct": 0.0,
-      "weekday": "Tue"
-    },
-    {
-      "start_date": "2027-03-09",
-      "nights": 4,
-      "best_price": 8300,
-      "initial_price": 8300,
-      "currency": "SGD",
-      "discount_pct": 0.0,
-      "weekday": "Tue"
-    },
-    {
-      "start_date": "2027-03-09",
-      "nights": 5,
-      "best_price": 9848,
-      "initial_price": 10362,
-      "currency": "SGD",
-      "discount_pct": 5.0,
-      "weekday": "Tue"
-    },
-    {
-      "start_date": "2027-03-09",
-      "nights": 6,
-      "best_price": 15450,
-      "initial_price": 16258,
-      "currency": "SGD",
-      "discount_pct": 5.0,
       "weekday": "Tue"
     },
     {
