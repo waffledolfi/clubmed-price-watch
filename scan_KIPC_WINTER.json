@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T11:22:54",
+  "generated": "2026-12-12T12:23:11",
   "product_id": "KIPC_WINTER",
   "range": [
     "2026-12-01",
@@ -18,8 +18,8 @@
     {
       "start_date": "2026-12-15",
       "nights": 4,
-      "best_price": 8976,
-      "initial_price": 8976,
+      "best_price": 11096,
+      "initial_price": 11096,
       "currency": "SGD",
       "discount_pct": 0.0,
       "weekday": "Tue"
@@ -72,8 +72,8 @@
     {
       "start_date": "2027-01-12",
       "nights": 4,
-      "best_price": 12200,
-      "initial_price": 12200,
+      "best_price": 15932,
+      "initial_price": 15932,
       "currency": "SGD",
       "discount_pct": 0.0,
       "weekday": "Tue"
@@ -81,8 +81,8 @@
     {
       "start_date": "2027-01-12",
       "nights": 5,
-      "best_price": 14454,
-      "initial_price": 15210,
+      "best_price": 18874,
+      "initial_price": 19862,
       "currency": "SGD",
       "discount_pct": 5.0,
       "weekday": "Tue"
@@ -90,8 +90,8 @@
     {
       "start_date": "2027-01-12",
       "nights": 6,
-      "best_price": 17310,
-      "initial_price": 18216,
+      "best_price": 26576,
+      "initial_price": 27968,
       "currency": "SGD",
       "discount_pct": 5.0,
       "weekday": "Tue"
@@ -126,8 +126,8 @@
     {
       "start_date": "2027-01-26",
       "nights": 4,
-      "best_price": 8322,
-      "initial_price": 8322,
+      "best_price": 8734,
+      "initial_price": 8734,
       "currency": "SGD",
       "discount_pct": 0.0,
       "weekday": "Tue"
@@ -135,8 +135,8 @@
     {
       "start_date": "2027-01-26",
       "nights": 5,
-      "best_price": 9982,
-      "initial_price": 10502,
+      "best_price": 10476,
+      "initial_price": 11022,
       "currency": "SGD",
       "discount_pct": 5.0,
       "weekday": "Tue"
@@ -144,8 +144,8 @@
     {
       "start_date": "2027-01-26",
       "nights": 6,
-      "best_price": 11992,
-      "initial_price": 12618,
+      "best_price": 12588,
+      "initial_price": 13244,
       "currency": "SGD",
       "discount_pct": 5.0,
       "weekday": "Tue"
