@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T12:23:11",
+  "generated": "2026-12-14T10:53:52",
   "product_id": "KIPC_WINTER",
   "range": [
     "2026-12-01",
@@ -119,33 +119,6 @@
       "nights": 6,
       "best_price": 12610,
       "initial_price": 13268,
-      "currency": "SGD",
-      "discount_pct": 5.0,
-      "weekday": "Tue"
-    },
-    {
-      "start_date": "2027-01-26",
-      "nights": 4,
-      "best_price": 8734,
-      "initial_price": 8734,
-      "currency": "SGD",
-      "discount_pct": 0.0,
-      "weekday": "Tue"
-    },
-    {
-      "start_date": "2027-01-26",
-      "nights": 5,
-      "best_price": 10476,
-      "initial_price": 11022,
-      "currency": "SGD",
-      "discount_pct": 5.0,
-      "weekday": "Tue"
-    },
-    {
-      "start_date": "2027-01-26",
-      "nights": 6,
-      "best_price": 12588,
-      "initial_price": 13244,
       "currency": "SGD",
       "discount_pct": 5.0,
       "weekday": "Tue"
