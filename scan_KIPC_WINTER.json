@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T02:32:43",
+  "generated": "2026-12-20T02:02:37",
   "product_id": "KIPC_WINTER",
   "range": [
     "2026-12-01",
@@ -15,33 +15,6 @@
   "extras_note": "snowboard set, 4 days, 2 adults + airport transfers - paid separately, NOT in the Club Med price",
   "target": 4800,
   "results": [
-    {
-      "start_date": "2026-12-29",
-      "nights": 4,
-      "best_price": 11852,
-      "initial_price": 11852,
-      "currency": "SGD",
-      "discount_pct": 0.0,
-      "weekday": "Tue"
-    },
-    {
-      "start_date": "2026-12-29",
-      "nights": 5,
-      "best_price": 13240,
-      "initial_price": 13932,
-      "currency": "SGD",
-      "discount_pct": 5.0,
-      "weekday": "Tue"
-    },
-    {
-      "start_date": "2026-12-29",
-      "nights": 6,
-      "best_price": 15442,
-      "initial_price": 16248,
-      "currency": "SGD",
-      "discount_pct": 5.0,
-      "weekday": "Tue"
-    },
     {
       "start_date": "2027-01-12",
       "nights": 4,
