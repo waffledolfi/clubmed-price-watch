@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T04:00:19",
+  "generated": "2026-12-24T03:31:35",
   "product_id": "KIPC_WINTER",
   "range": [
     "2026-12-01",
@@ -15,33 +15,6 @@
   "extras_note": "snowboard set, 4 days, 2 adults + airport transfers - paid separately, NOT in the Club Med price",
   "target": 4800,
   "results": [
-    {
-      "start_date": "2026-12-22",
-      "nights": 4,
-      "best_price": 10716,
-      "initial_price": 10716,
-      "currency": "SGD",
-      "discount_pct": 0.0,
-      "weekday": "Tue"
-    },
-    {
-      "start_date": "2026-12-22",
-      "nights": 5,
-      "best_price": 12854,
-      "initial_price": 13526,
-      "currency": "SGD",
-      "discount_pct": 5.0,
-      "weekday": "Tue"
-    },
-    {
-      "start_date": "2026-12-22",
-      "nights": 6,
-      "best_price": 15524,
-      "initial_price": 16336,
-      "currency": "SGD",
-      "discount_pct": 5.0,
-      "weekday": "Tue"
-    },
     {
       "start_date": "2027-01-12",
       "nights": 4,
@@ -99,8 +72,8 @@
     {
       "start_date": "2027-01-26",
       "nights": 4,
-      "best_price": 8320,
-      "initial_price": 8320,
+      "best_price": 8732,
+      "initial_price": 8732,
       "currency": "SGD",
       "discount_pct": 0.0,
       "weekday": "Tue"
@@ -108,8 +81,8 @@
     {
       "start_date": "2027-01-26",
       "nights": 5,
-      "best_price": 9976,
-      "initial_price": 10496,
+      "best_price": 12942,
+      "initial_price": 13618,
       "currency": "SGD",
       "discount_pct": 5.0,
       "weekday": "Tue"
@@ -117,8 +90,8 @@
     {
       "start_date": "2027-01-26",
       "nights": 6,
-      "best_price": 11988,
-      "initial_price": 12614,
+      "best_price": 15552,
+      "initial_price": 16366,
       "currency": "SGD",
       "discount_pct": 5.0,
       "weekday": "Tue"
@@ -214,6 +187,33 @@
       "weekday": "Tue"
     },
     {
+      "start_date": "2027-03-09",
+      "nights": 4,
+      "best_price": 6640,
+      "initial_price": 6640,
+      "currency": "SGD",
+      "discount_pct": 0.0,
+      "weekday": "Tue"
+    },
+    {
+      "start_date": "2027-03-09",
+      "nights": 5,
+      "best_price": 7820,
+      "initial_price": 8226,
+      "currency": "SGD",
+      "discount_pct": 4.9,
+      "weekday": "Tue"
+    },
+    {
+      "start_date": "2027-03-09",
+      "nights": 6,
+      "best_price": 9358,
+      "initial_price": 9844,
+      "currency": "SGD",
+      "discount_pct": 4.9,
+      "weekday": "Tue"
+    },
+    {
       "start_date": "2027-03-16",
       "nights": 4,
       "best_price": 10406,
@@ -243,8 +243,8 @@
     {
       "start_date": "2027-03-23",
       "nights": 4,
-      "best_price": 5820,
-      "initial_price": 5820,
+      "best_price": 6108,
+      "initial_price": 6108,
       "currency": "SGD",
       "discount_pct": 0.0,
       "weekday": "Tue"
